@@ -28,7 +28,7 @@ Currently wai-devel is built and tested against:
 * GHC-7.10
 
 
-## Reagrding file watching
+## File watching
 wai-devel uses the the module you have chosen (e.g Application) to find the files to watch for changes in. It watches the files it imports and their Template Haskell dependencies as well as the cabal file.
 
 ## Command line arguments
