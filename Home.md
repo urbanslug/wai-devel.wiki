@@ -3,7 +3,7 @@ wai-devel is a  development server for wai compliant haskell web applications.
 
 Its name changed from yesod-devel (the haskell reddit community suggested this).
 
-# What wai-devel expects from your application
+## What wai-devel expects from your application
 NOTHING
 Yes, wai-devel expects nothing from your application. However, your application shall receive a port number through the environment variable PORT.
 
@@ -18,20 +18,20 @@ wai-devel takes PORT and then cycles through various port numbers adding 1 to PO
 
 Reverse proxying is important for error reporting, future proofing and other ways of abstracting away the services wai-devel provides to your application.
 
-# Moved to stack
+## Moved to stack
 Currently wai-devel has been tested and used with stack. Support for use with the cabal-install binary is underway.
 
-# Compatible versions of GHC
+## Compatible versions of GHC
 Currently wai-devel is built and tested against:
 
 * GHC-7.8
 * GHC-7.10
 
 
-# Reagrding file watching
+## Reagrding file watching
 wai-devel uses the the module you have chosen (e.g Application) to find the files to watch for changes in. It watches the files it imports and their Template Haskell dependencies as well as the cabal file.
 
-# Command line arguments
+## Command line arguments
 
 * -r *to turn off reverse proxying*
 
