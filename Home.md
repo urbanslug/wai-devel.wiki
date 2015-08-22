@@ -7,8 +7,6 @@ Its name changed from yesod-devel (the haskell reddit community suggested this).
 NOTHING
 Yes, wai-devel expects nothing from your application. However, your application shall receive a port number through the environment variable PORT.
 
-UPDATE: Due to it’s reliance on ide-backend you also have to set the environment variable GHC_PACKAGE_PATH
-
 What PORT is used for:
 
 Your application shall listen for connections on localhost:<PORT> wai-devel by default creates a reverse proxy from port number 3000 to your application which is listening in on PORT.
