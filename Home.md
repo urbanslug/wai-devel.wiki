@@ -21,6 +21,8 @@ Reverse proxying is important for error reporting, future proofing and other way
 ## Moved to stack
 Currently wai-devel has been tested and used with stack. Support for use with the cabal-install binary is underway.
 
+Thanks to it's dependence on stack you can pass the STACK_YAML=... variable to wai-devel, for example: `STACK_YAML=stack-7.10 wai-devel`
+
 ## Compatible versions of GHC
 Currently wai-devel is built and tested against:
 
