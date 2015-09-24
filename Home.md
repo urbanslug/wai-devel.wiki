@@ -38,5 +38,5 @@ wai-devel uses the the module you have chosen (e.g Application) to find the file
 * --show-iface [hi file] *passes this command to ghc*
 Same as ghc --show-iface
 
-* -p *Path to the file with the function you want to run*
-* -f *The function you want to run*
+* -p *Path to the file with the function you want to run* defaults to Application.hs
+* -f *The function you want to run* defaults to develMain
