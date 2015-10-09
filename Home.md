@@ -24,5 +24,5 @@ wai-devel uses the the module you have chosen (e.g Application) to find the file
 ## Command line arguments
 
 * -r *to turn off reverse proxying*
-* -p *Path to the file with the function you want to run* **defaults to Application.hs**
-* -f *The function you want to run* **defaults to develMain**
+* -p *Path to the file with the function you want to run* defaults to **Application.hs**
+* -f *The function you want to run* defaults to **develMain**
