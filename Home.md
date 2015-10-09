@@ -4,7 +4,11 @@ wai-devel is a  development server for wai compliant haskell web applications.
 Its name changed from yesod-devel (the haskell reddit community suggested this).
 
 ## What wai-devel expects from your application
-NOTHING  
+
+By default, wai-devel expects there to be a file named `Application.hs` with a function named `develMain`. You can specify a different file and function name with command line flags like so:
+
+    wai-devel -p YourFile.hs -c yourDevelFunc
+
 However, you should look at https://github.com/urbanslug/wai-devel/wiki/PORT
 
 ## Moved to stack
