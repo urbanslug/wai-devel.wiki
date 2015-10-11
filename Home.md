@@ -12,7 +12,7 @@ By default, wai-devel expects there to be a file named `Application.hs` with a f
 However, you should look at https://github.com/urbanslug/wai-devel/wiki/PORT
 
 ## Stack and Cabal-install
-wai-devel works with with both stack and the cabal-install binary. Whichever you want to use.
+wai-devel works with with both stack and the cabal-install binary. Whichever you want to use.  
 Previously it was limited to use with stack only. This is no longer the case.
 
 ## Compatible versions of GHC
